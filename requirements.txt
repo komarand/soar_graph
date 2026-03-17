@@ -1,0 +1,14 @@
+# Ядро фреймворка и LLM
+langchain>=0.1.0
+langgraph>=0.0.26
+langchain-openai>=0.0.5  # Или другая модель (anthropic, google-genai)
+
+# Память и Базы Данных
+redis>=5.0.0             # Для рабочей памяти
+falkordb>=1.0.0          # Для семантической/графовой памяти
+psycopg2-binary>=2.9.9   # Адаптер PostgreSQL
+pgvector>=0.2.5          # Работа с векторами в Postgres
+
+# Утилиты
+python-dotenv>=1.0.1     # Чтение .env файлов
+pydantic>=2.0.0          # Валидация данных
